@@ -1,20 +1,46 @@
-<div align="center">
+ <div align="center">
 
 # Hi, I'm Erick 👋
 
-**Software Development student building full-stack apps with React, Spring Boot & MySQL**
+**Cybersecurity Student | Aspiring Blue Team Analyst | Software Development Student**
+
+Interested in cybersecurity, network security, vulnerability analysis and defensive security.
+
+[LinkedIn](https://www.linkedin.com/in/erick-weiller-lansarin) · [Email](mailto:ericklansarin@gmail.com)
 
 </div>
 
+---
+
 ## 🚀 About Me
 
-- 🎓 Studying **Desenvolvimento de Software Multiplataforma (DSM)** at FATEC Indaiatuba
-- 💻 Building full-stack projects with **React**, **Spring Boot** and **MySQL**
-- 🌱 Currently deepening my backend foundations with **Node.js** and **TypeScript**
-- 🏆 Developer at **DESAFIO HACKATHON – SEMURB 2026** (FATEC Indaiatuba)
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/erick-weiller-lansarin) · [email](mailto:ericklansarin@gmail.com)
+- 🎓 Studying **Multiplatform Software Development (DSM)** at FATEC Indaiatuba, Brazil.
+- 🔐 Transitioning into **Cybersecurity**, with a focus on Blue Team and SOC operations.
+- 📚 Currently studying **Cisco CyberOps Associate** and **Network Fundamentals & Cybersecurity** at SENAI.
+- 🏆 Completed the **Santander Cybersecurity: From Zero to Practice** bootcamp (DIO).
+- 🧪 Practicing cybersecurity through hands-on labs, network analysis, enumeration and security challenges.
+- 💻 Software development background with experience in Java, Python, React and SQL.
+- 🌱 Continuously learning about network security, threat detection and incident response.
 
-## 🛠️ Tech Stack
+## 🛡️ Cybersecurity
+
+**Tools & Technologies**
+
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+
+**Areas of Study**
+
+- Network Fundamentals and Protocols
+- Network Enumeration
+- Brute Force and Password Spraying
+- Vulnerability Assessment
+- Linux Fundamentals
+- Blue Team and SOC Fundamentals
+
+## 💻 Development Background
 
 **Languages**
 
@@ -23,16 +49,10 @@
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Frontend**
+**Frameworks & Databases**
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Backend & Data**
-
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 **Tools**
@@ -43,8 +63,26 @@
 
 ## 📌 Featured Projects
 
-### 🔹 [AmbyData](https://github.com/ErickWL/AmbyData-Project)
-Full-stack industrial monitoring dashboard, built as a FATEC integrative project (Projeto Integrador DSM). React + Vite on the frontend, a Spring Boot REST API on the backend, and MySQL with JPA/Hibernate for persistence.
+### 🔐 [Cybersecurity Bootcamp – Brute Force Challenge](https://github.com/ErickWL/Cybersecurity-Bootcamp-Santander-DIO-Desafio-Brute-force)
+
+Hands-on cybersecurity lab developed during the Santander Cybersecurity Bootcamp (DIO).
+
+Practical exercises involving authentication testing, network enumeration, SMB analysis and brute-force techniques using Kali Linux, Medusa and enum4linux.
+
+`Kali Linux` `Medusa` `enum4linux` `SMB` `Metasploitable 2`
+
+### 🏭 [AmbyData](https://github.com/ErickWL/AmbyData-Project)
+
+Full-stack industrial monitoring dashboard developed as a FATEC integrative project (Projeto Integrador DSM).
+
+Built with React and Vite on the frontend, Spring Boot REST API on the backend, and MySQL with JPA/Hibernate for persistence.
 
 `React` `Vite` `Spring Boot` `MySQL` `JPA/Hibernate`
+
+---
+
+<div align="center">
+
+**Always learning. Always improving.**
+
 </div>
